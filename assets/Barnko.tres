@@ -1,0 +1,7 @@
+[gd_resource type="Resource" script_class="KwibbieStats" format=3 uid="uid://bky241o731ddb"]
+
+[ext_resource type="Script" uid="uid://cjqqdrkitck5y" path="res://scripts/kwibbie_stats.gd" id="1_qv4rj"]
+
+[resource]
+script = ExtResource("1_qv4rj")
+name = "Barnko"

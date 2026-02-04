@@ -1,3 +1,7 @@
 [gd_scene format=3 uid="uid://epuejqwsqyt6"]
 
+[ext_resource type="PackedScene" uid="uid://biouloouo22xp" path="res://scenes/kwib.tscn" id="1_hddm4"]
+
 [node name="Playground" type="Node2D" unique_id=1470942589]
+
+[node name="Kwib" parent="." unique_id=2142424386 instance=ExtResource("1_hddm4")]

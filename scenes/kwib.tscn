@@ -1,14 +1,23 @@
 [gd_scene format=3 uid="uid://biouloouo22xp"]
 
 [ext_resource type="Script" uid="uid://clkve1xnoi1a3" path="res://scripts/state_machine.gd" id="1_srayu"]
+[ext_resource type="Script" uid="uid://bm1ibb3abop8c" path="res://scripts/kwibbie_egg.gd" id="2_lpvns"]
 
 [node name="Kwib" type="CharacterBody2D" unique_id=2142424386]
+input_pickable = true
 
 [node name="Polygon2D" type="Polygon2D" parent="." unique_id=742974277]
+polygon = PackedVector2Array(108, 97, 119, 74, 131, 94, 130, 100, 127, 104, 121, 104, 114, 104, 112, 101)
 
 [node name="CollisionPolygon2D" type="CollisionPolygon2D" parent="." unique_id=1126797993]
-position = Vector2(177, 61)
-polygon = PackedVector2Array(18, 14, 143, 63, 179, 36, 219, 114, 3, 96)
+position = Vector2(95, 70)
+polygon = PackedVector2Array(24, 5, 36, 25, 31, 33, 19, 34, 15, 26)
 
-[node name="State_Machine" type="Node" parent="." unique_id=1768046955]
+[node name="State_Machine" type="Node" parent="." unique_id=1768046955 node_paths=PackedStringArray("initial_state")]
 script = ExtResource("1_srayu")
+initial_state = NodePath("KwibbieEgg")
+
+[node name="KwibbieEgg" type="Node" parent="State_Machine" unique_id=1277020443 node_paths=PackedStringArray("kwib")]
+script = ExtResource("2_lpvns")
+kwib = NodePath("../..")
+metadata/_custom_type_script = "uid://bm1ibb3abop8c"
